@@ -1,29 +1,7 @@
-<!DOCTYPE html>
-<html>
-<head>
-<style>
-  body { font-family: monospace; font-size: 24px; padding: 20px; }
-  .cursor { animation: blink 0.8s infinite; }
-  @keyframes blink { 50% { opacity: 0; } }
-</style>
-</head>
-<body>
+<p align="center"> $\color{#cc0000}{\text{you love the way}}$
+<p align="center"> $\color{#b20000}{\text{i look at you}}$
+<p align="center"> $\color{#990000}{\text{while taking pleasure}}$
+<p align="center"> $\color{#7f0000}{\text{in the awful things you put me through}}$
 
-  <span id="typewriter"></span><span class="cursor">|</span>
+<img width="736" height="648" alt="290ad04bb25b3373f901cfe0abb4bde5 jpg" src="https://github.com/user-attachments/assets/14f63331-91bc-4f0f-be0f-392a5b04c59e" />
 
-  <script>
-    const text = "Hello, welcome to my project!";
-    let index = 0;
-
-    function type() {
-      if (index < text.length) {
-        document.getElementById("typewriter").textContent += text.charAt(index);
-        index++;
-        setTimeout(type, 100); // Speed in milliseconds
-      }
-    }
-    type();
-  </script>
-
-</body>
-</html>
