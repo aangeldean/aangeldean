@@ -3,5 +3,6 @@
 <p align="center"> $\color{#990000}{\text{while taking pleasure}}$
 <p align="center"> $\color{#7f0000}{\text{in the awful things you put me through}}$
 
-<p align="center"> <img width="736" height="648" alt="290ad04bb25b3373f901cfe0abb4bde5 jpg" src="https://github.com/user-attachments/assets/14f63331-91bc-4f0f-be0f-392a5b04c59e" />
+<p align="center"> <img width="838" height="658" alt="image" src="https://github.com/user-attachments/assets/03fbc12a-8e76-41c5-bb1b-258e9e2c38ea" />
+
 
